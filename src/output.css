@@ -363,6 +363,9 @@
   .justify-center {
     justify-content: center;
   }
+  .gap-2\.5 {
+    gap: calc(var(--spacing) * 2.5);
+  }
   .gap-\[0px\] {
     gap: 0px;
   }
@@ -449,6 +452,12 @@
   .text-\[15px\] {
     font-size: 15px;
   }
+  .text-\[16px\] {
+    font-size: 16px;
+  }
+  .text-\[22px\] {
+    font-size: 22px;
+  }
   .text-\[25px\] {
     font-size: 25px;
   }
@@ -461,6 +470,9 @@
   }
   .text-\[\#446DF6\] {
     color: #446DF6;
+  }
+  .text-\[2\] {
+    color: 2;
   }
   .text-gray-600 {
     color: var(--color-gray-600);
