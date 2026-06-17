@@ -303,6 +303,12 @@
   .w-\[70px\] {
     width: 70px;
   }
+  .w-\[100\%\] {
+    width: 100%;
+  }
+  .w-\[100\] {
+    width: 100;
+  }
   .w-\[150px\] {
     width: 150px;
   }
@@ -369,6 +375,12 @@
   .gap-\[0px\] {
     gap: 0px;
   }
+  .gap-\[1\] {
+    gap: 1;
+  }
+  .gap-\[2\] {
+    gap: 2;
+  }
   .gap-\[10px\] {
     gap: 10px;
   }
@@ -415,6 +427,9 @@
   }
   .border-gray-500 {
     border-color: var(--color-gray-500);
+  }
+  .bg-\[\#141B41\] {
+    background-color: #141B41;
   }
   .bg-\[\#446DF6\] {
     background-color: #446DF6;
@@ -473,6 +488,9 @@
   }
   .text-\[2\] {
     color: 2;
+  }
+  .text-\[white\] {
+    color: white;
   }
   .text-gray-600 {
     color: var(--color-gray-600);
